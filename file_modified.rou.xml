@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-11-24 14:33:18 by Eclipse SUMO netedit Version 1.24.0
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- VTypes -->
+    <vType id="t_0" vClass="custom1"/>
+    <!-- Routes -->
+    <route id="r_0" edges="E2 E2.75 E2.102 E2.102.18"/>
+    <route id="r_1" edges="E2 E0 -E10.7"/>
+    <route id="r_10" edges="E1 E1.87 E1.51 E1.66"/>
+    <route id="r_11" edges="E1 E1.87 -E20 -E20.24"/>
+    <route id="r_2" edges="E2 E2.75 E1.51 E1.66"/>
+    <route id="r_3" edges="-E2 E4 E1.66"/>
+    <route id="r_4" edges="-E2 -E2.132 -E20 -E20.24"/>
+    <route id="r_5" edges="-E2 -E2.132 -E10 -E10.7"/>
+    <route id="r_6" edges="-E1 E3 -E20.24"/>
+    <route id="r_7" edges="-E1 -E1.66 -E10 -E10.7"/>
+    <route id="r_8" edges="-E1 -E1.66 E2.102 E2.102.18"/>
+    <route id="r_9" edges="E1 E5 E2.102.18"/>
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+    <flow id="f_0" begin="0.00" color="255,22,0" from="-E1" to="-E20.24" end="3600.00" vehsPerHour="820.05"/>
+    <flow id="f_1" begin="0.00" color="255,0,213" from="-E1" to="E2.102.18" end="3600.00" vehsPerHour="820.05"/>
+    <flow id="f_11" begin="0.00" color="0,9,255" from="E1" to="E2.102.18" end="3600.00" vehsPerHour="820.05"/>
+    <flow id="f_2" begin="0.00" color="143,0,255" from="-E1" to="-E10.7" end="3600.00" vehsPerHour="820.05"/>
+    <flow id="f_3" begin="0.00" from="-E2" to="E1.66" end="3600.00" number="821"/>
+    <flow id="f_4" begin="0.00" from="-E2" to="-E10.7" via="-E2.132 -E10" end="3600.00" vehsPerHour="820.05"/>
+    <flow id="f_5" begin="0.00" from="E2" to="E1.66" end="3600.00" vehsPerHour="820.05"/>
+    <flow id="f_6" begin="0.00" color="22,255,0" from="E2" to="-E10.7" end="3600.00" number="821"/>
+    <flow id="f_7" begin="0.00" from="E1" to="-E20.24" end="3600.00" number="821"/>
+    <flow id="f_8" begin="0.00" from="E1" to="E1.66" end="3600.00" number="821"/>
+    <flow id="f_9" begin="0.00" from="-E2" to="-E20.24" via="-E2.132 -E20" end="3600.00" vehsPerHour="820.05"/>
+    <flow id="t_1" begin="0.00" from="E2" to="E2.102.18" via="E2.75 E2.102" end="3600.00" vehsPerHour="820.05"/>
+</routes>
